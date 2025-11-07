@@ -1,0 +1,10 @@
+{
+    "time": "2025-11-07 16:30:40",
+    "samples": 200,
+    "metrics": {
+        "AUC": 0.621,
+        "LogLoss": 0.562,
+        "Precision": 0.286
+    },
+    "note": "嵌入通过 M3E+CLIP+VideoMAE 模型生成"
+}

@@ -1,0 +1,10 @@
+{
+    "time": "2025-11-06 16:18:58",
+    "samples": 3000,
+    "metrics": {
+        "AUC": 0.56,
+        "LogLoss": 0.486,
+        "Precision": 0.0
+    },
+    "note": "嵌入向量为模拟数据；可替换为真实 DeepSeek‑V2 输出。"
+}
